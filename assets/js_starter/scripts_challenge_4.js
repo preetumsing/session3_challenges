@@ -27,11 +27,16 @@ function clearStorage () {
  * Load saved data from localStorage
  */
 function loadSaved () {
-    //
+    let fields = form.elements;
+
+    for (let field of fields) {
+        let saved = localStorage.getItem(prefix + field.id);
+        if(!saved) continue;
+        field.value = saved;
+    }
 }
 
-// Load saved data from localStorage
-
+loadSaved();
 
 // Listen for DOM events
 form.addEventListener('input', inputHandler);
