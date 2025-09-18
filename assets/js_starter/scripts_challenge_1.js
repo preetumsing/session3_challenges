@@ -23,9 +23,9 @@ const userObject = {
 };
 
 // Execute the method to change the age
-
+userObject.changeAge(36);
 
 // Log the updated complexObject
-
+console.log(userObject.age); //36
 
 
