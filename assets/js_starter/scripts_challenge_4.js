@@ -1,6 +1,6 @@
 // Challenge 4 Starter
 // Get the form element
-
+const form = document.querySelector('#save-me');
 
 // localStorage prefix
 let prefix = 'autosave_';
@@ -9,8 +9,11 @@ let prefix = 'autosave_';
  * Handle input events
  * @param  {Event} event The event object
  */
-function inputHandler (event) {
-    //
+function inputHandler(event) {
+    // save the event target
+    let field = event.target;
+
+    localStorage.setItem(prefix + field.id, field.value);
 }
 
 /**
@@ -31,3 +34,5 @@ function loadSaved () {
 
 
 // Listen for DOM events
+form.addEventListener('input', inputHandler);
+form.addEventListener('submit', clearStorage);
