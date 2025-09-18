@@ -20,7 +20,11 @@ function inputHandler(event) {
  * Clear all of the saved fields from storage
  */
 function clearStorage () {
-    //
+    let fields = form.elements;
+
+    for (let field of fields) {
+        localStorage.removeItem(prefix + field.id);
+    }
 }
 
 /**
