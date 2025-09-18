@@ -21,14 +21,18 @@ const userObject = {
 function deepClone(userObject) {
     return JSON.parse(JSON.stringify(userObject));
 }
-
+const clone1 = deepClone(userObject);
+const clone2 = deepClone(userObject);
+const clone3 = deepClone(userObject);
 
 // Store the cloned objects in an array
-
+let cloneArray = [clone1, clone2, clone3];
+clone1.age = 10;
+clone2.age = 20;
 
 // Sort the array of cloned objects based on the 'age' property in ascending order
-
+cloneArray.sort((a, b) => a.age - b.age);
 
 // Log the sorted array to the console
-
+console.table(cloneArray);
 
