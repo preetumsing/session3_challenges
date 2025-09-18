@@ -14,6 +14,16 @@ class UserObject {
 }
 
 // Create an instance of the ComplexObject class (hint: add the properties)
-const userObjectInstance = {}
+const userObjectInstance = new UserObject(
+    "Preetumsing",
+    "Luchowa",
+    36,
+    true,
+    {street: '8 John St', city: 'Perth', zipCode: '5162'},
+    ['JavaScript', 'PHP', '3D-Modelling'],
+    { facebook: 'ashLuchowa', linkedIn: '@ashLuchowa'},
+    true,
+)
 
 // Log the new instance of the object
+console.table(userObjectInstance);
