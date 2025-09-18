@@ -18,6 +18,9 @@ const userObject = {
 };
 
 // Deep clone the complexObject three times using the spread operator for shallow cloning
+function deepClone(userObject) {
+    return JSON.parse(JSON.stringify(userObject));
+}
 
 
 // Store the cloned objects in an array
